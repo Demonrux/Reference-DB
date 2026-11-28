@@ -96,19 +96,20 @@ cmake --build build --config Release
 ## Структура проекта
 
 ```text
-include/
-  Field.h             Модель поля и записи
-  DirectFileTable.h   Интерфейс файлового хранилища
-  TableService.h      Операции над таблицей
-  ConsoleApp.h        Интерфейс приложения
-
-src/
-  DirectFileTable.cpp Работа с бинарным файлом
-  TableService.cpp    Проверки и рекурсивный поиск
-  ConsoleApp.cpp      Меню и формы FTXUI
-  main.cpp            Точка входа
-
-docs/
-  architecture.svg    Диаграмма для README
-  architecture.html  HTML-версия диаграммы с экспортом
+Reference-DB/
+├── include/
+│   ├── Field.h             Модель поля и записи
+│   ├── DirectFileTable.h   Интерфейс файлового хранилища
+│   ├── TableService.h      Операции над таблицей
+│   └── ConsoleApp.h        Интерфейс приложения
+├── src/
+│   ├── DirectFileTable.cpp Работа с бинарным файлом
+│   ├── TableService.cpp    Проверки и рекурсивный поиск
+│   ├── ConsoleApp.cpp      Меню и формы FTXUI
+│   └── main.cpp            Точка входа
+├── docs/
+│   └── architecture.svg    Диаграмма
+├── .gitignore
+├── CMakeLists.txt
+└── README.md
 ```
