@@ -1,0 +1,7 @@
+/build/
+/cmake-build-*/
+/.qtcreator/
+/.qtc_clangd/
+
+*.user
+*.user.*
